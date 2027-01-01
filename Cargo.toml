@@ -1,6 +1,6 @@
 [package]
 name = "id_vaudit"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2024"
 authors = ["Industrial <tom.wieland@gmail.com>"]
 description = "Audit log summaries for STIG evidence: auditd's log read incrementally, summarised per rule key and per day, exported as node_exporter textfile metrics and a bounded evidence store"
